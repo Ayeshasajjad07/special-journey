@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Postora is a modern interactive blog website where readers discover stories, explore posts and read conversations.">
+
+    <title>Postora | Stories Worth Reading</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo" aria-label="Postora Home">
+                <span class="logo-text">Postora</span><span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#how-it-works">Our Process</a>
+                <a href="#posts">Stories</a>
+            </div>
+
+            <a href="#posts" class="nav-button">
+                Discover Stories <span>↗</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    A LITTLE INSPIRATION, EVERY DAY
+                </span>
+
+                <h1 class="hero-title">
+                    Ideas become
+                    <span class="title-line">stories.</span>
+                    Stories <span class="accent-text">move us.</span>
+                </h1>
+
+                <p class="hero-description">
+                    A place to discover fresh perspectives,
+                    explore thoughtful posts and follow
+                    the conversations behind every story.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#posts" class="primary-btn">
+                        Explore the stories
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Get to know Postora
+                    </a>
+
+                </div>
+
+                <div class="hero-bottom-note">
+                    <span class="note-circle"></span>
+                    READ SOMETHING THAT MATTERS
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="hero-image-frame">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1100&q=85"
+                        alt="Writing in a notebook"
+                        fetchpriority="high"
+                    >
+
+                    <span class="image-caption">
+                        POSTORA JOURNAL
+                    </span>
+
+                </div>
+
+                <div class="hero-floating-card">
+                    <span class="floating-star">✦</span>
+                    <div>
+                        <strong>Fresh perspectives</strong>
+                        <span>Ideas for curious minds</span>
+                    </div>
+                </div>
+
+                <div class="hero-side-text">
+                    STORIES ARE WAITING
+                </div>
+
+                <div class="hero-decoration"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRO STRIP -->
+        <section class="intro-strip container reveal">
+
+            <div class="intro-label">
+                <span>01</span>
+                <strong>Curiosity starts here</strong>
+            </div>
+
+            <p>
+                Read a little. Discover a lot.
+            </p>
+
+            <a href="#posts">START EXPLORING ↗</a>
+
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="features container">
+
+            <article class="feature reveal">
+
+                <span class="feature-number">01</span>
+
+                <div>
+                    <h3>Discover</h3>
+                    <p>Find ideas worth your time.</p>
+                </div>
+
+            </article>
+
+            <article class="feature reveal">
+
+                <span class="feature-number">02</span>
+
+                <div>
+                    <h3>Read</h3>
+                    <p>Explore posts in a clear layout.</p>
+                </div>
+
+            </article>
+
+            <article class="feature reveal">
+
+                <span class="feature-number">03</span>
+
+                <div>
+                    <h3>Connect</h3>
+                    <p>See what readers are saying.</p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about-section container" id="about">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">THE STORY BEHIND POSTORA</span>
+
+                <h2>
+                    More than a blog.
+                    <span>A world of ideas.</span>
+                </h2>
+
+                <p>
+                    Postora is an interactive Posts Viewer project
+                    built with HTML, CSS and JavaScript.
+                    It connects to an external API to fetch
+                    posts and comments and displays them
+                    in a beautiful, user-friendly interface.
+                </p>
+
+            </div>
+
+
+            <div class="about-layout">
+
+                <div class="about-image reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                        alt="Creative reading and working space"
+                        loading="lazy"
+                    >
+
+                    <span>THE ART OF DISCOVERY</span>
+
+                </div>
+
+
+                <div class="about-details">
+
+                    <article class="about-item reveal">
+
+                        <span>01</span>
+
+                        <div>
+                            <h3>What are we building?</h3>
+                            <p>
+                                A dynamic Posts Viewer where
+                                readers can browse articles,
+                                explore content and open
+                                related discussions.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="about-item reveal">
+
+                        <span>02</span>
+
+                        <div>
+                            <h3>Where does data come from?</h3>
+                            <p>
+                                JSONPlaceholder provides
+                                sample posts and comments
+                                through online HTTP requests.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="about-item reveal">
+
+                        <span>03</span>
+
+                        <div>
+                            <h3>What makes it interactive?</h3>
+                            <p>
+                                JavaScript fetches external data,
+                                handles loading and errors,
+                                and updates the page dynamically.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WORKFLOW -->
+        <section class="workflow-section" id="how-it-works">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">BEHIND THE EXPERIENCE</span>
+
+                    <h2>
+                        How the magic
+                        <span>happens.</span>
+                    </h2>
+
+                    <p>
+                        Six important steps explain how
+                        the Postora JavaScript project works.
+                    </p>
+
+                </div>
+
+
+                <div class="workflow-grid">
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">01</span>
+                        <h3>API Request</h3>
+                        <p>
+                            JavaScript sends a request to
+                            JSONPlaceholder to retrieve posts.
+                        </p>
+                        <code>fetch(API_URL)</code>
+                    </article>
+
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">02</span>
+                        <h3>Loading State</h3>
+                        <p>
+                            A loading spinner appears while
+                            the server responds.
+                        </p>
+                        <code>loading.classList</code>
+                    </article>
+
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">03</span>
+                        <h3>Display Posts</h3>
+                        <p>
+                            JSON data is converted into
+                            attractive interactive cards.
+                        </p>
+                        <code>displayPosts()</code>
+                    </article>
+
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">04</span>
+                        <h3>Read Comments</h3>
+                        <p>
+                            Selecting a post retrieves
+                            its related reader comments.
+                        </p>
+                        <code>fetchComments()</code>
+                    </article>
+
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">05</span>
+                        <h3>Error Handling</h3>
+                        <p>
+                            Try and catch handle failed
+                            requests and show useful messages.
+                        </p>
+                        <code>try / catch</code>
+                    </article>
+
+
+                    <article class="workflow-card reveal">
+                        <span class="step-number">06</span>
+                        <h3>Retry Option</h3>
+                        <p>
+                            Readers can retry the request
+                            if the data fails to load.
+                        </p>
+                        <code>fetchPosts()</code>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- POSTS -->
+        <section class="posts-section container" id="posts">
+
+            <div class="posts-heading reveal">
+
+                <div>
+                    <span class="eyebrow">YOUR NEXT GOOD READ</span>
+
+                    <h2>
+                        Stories worth
+                        <span>exploring.</span>
+                    </h2>
+
+                    <p>
+                        Browse interesting posts and
+                        discover a new perspective.
+                    </p>
+                </div>
+
+                <button class="refresh-btn" id="refreshBtn">
+                    <span>↻</span> Refresh Stories
+                </button>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="search-panel reveal">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search stories by title or content..."
+                        aria-label="Search stories"
+                    >
+
+                    <button id="clearSearch" aria-label="Clear search">
+                        ×
+                    </button>
+                </div>
+
+                <div class="filter-buttons" id="filterButtons">
+
+                    <button class="filter-btn active"
+                        data-filter="all">
+                        All Stories
+                    </button>
+
+                    <button class="filter-btn"
+                        data-filter="1">
+                        Collection 01
+                    </button>
+
+                    <button class="filter-btn"
+                        data-filter="2">
+                        Collection 02
+                    </button>
+
+                    <button class="filter-btn"
+                        data-filter="3">
+                        Collection 03
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- POSTS INFORMATION -->
+            <div class="posts-info">
+
+                <span>THE POSTORA COLLECTION</span>
+
+                <span id="postCount">Preparing stories...</span>
+
+            </div>
+
+
+            <!-- LOADING -->
+            <div id="loading" class="loading">
+
+                <div class="spinner"></div>
+
+                <h3>Gathering Stories</h3>
+
+                <p>
+                    Please wait while Postora collects
+                    your reading list.
+                </p>
+
+            </div>
+
+
+            <!-- ERROR -->
+            <div id="errorBox" class="error-box hidden">
+
+                <h3>Something went wrong.</h3>
+
+                <p id="errorMessage">
+                    Unable to load stories.
+                </p>
+
+                <button id="retryBtn" class="retry-btn">
+                    Try Again
+                </button>
+
+            </div>
+
+
+            <!-- POSTS -->
+            <div id="postsContainer" class="posts-grid"></div>
+
+
+        </section>
+
+
+        <!-- COMMENTS -->
+        <section
+            class="comments-section container hidden"
+            id="commentsSection"
+        >
+
+            <div class="comments-heading">
+
+                <div>
+                    <span class="eyebrow">THE READER'S VOICE</span>
+
+                    <h2>Join the conversation.</h2>
+
+                    <p id="selectedPostTitle"></p>
+                </div>
+
+                <button id="closeComments" class="close-btn">
+                    Close ×
+                </button>
+
+            </div>
+
+
+            <div id="commentsLoading" class="loading hidden">
+
+                <div class="spinner"></div>
+
+                <p>Loading reader discussions...</p>
+
+            </div>
+
+
+            <div id="commentsError" class="error-box hidden">
+
+                <h3>Comments could not be loaded.</h3>
+
+                <p id="commentsErrorMessage"></p>
+
+                <button id="commentsRetryBtn" class="retry-btn">
+                    Retry Comments
+                </button>
+
+            </div>
+
+
+            <div id="commentsContainer" class="comments-list"></div>
+
+        </section>
+
+
+        <!-- BOTTOM CTA -->
+        <section class="bottom-banner container reveal">
+
+            <span class="eyebrow">A WORLD OF IDEAS AWAITS</span>
+
+            <h2>
+                Every great idea begins
+                with a story.
+            </h2>
+
+            <p>
+                Find your next favourite read with Postora.
+            </p>
+
+            <a href="#posts" class="banner-btn">
+                Explore the collection ↗
+            </a>
+
+            <span class="banner-decoration">P.</span>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="footer-logo">
+                    Postora<span>.</span>
+                </a>
+
+                <p>Read a little. Discover a lot.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#posts">Stories</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            © 2026 Postora. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
